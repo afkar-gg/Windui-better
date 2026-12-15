@@ -16615,14 +16615,14 @@ innerMain.Visible=true
 end
 
 if aw.UIElements.BackgroundGradient then
-playVisTween(ap(aw.UIElements.BackgroundGradient,0.18,{
+playVisTween(ap(aw.UIElements.BackgroundGradient,0.32,{
 ImageTransparency=0,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 end
 
 local curThemeTrans=an.GetThemeProperty and an.GetThemeProperty("BackgroundTransparency",an.Theme)
 local targetBgTrans=(aw.Transparent and av.WindUI.TransparencyValue)or(typeof(curThemeTrans)=="number"and curThemeTrans)or 0
-playVisTween(ap(aw.UIElements.Main.Background,0.18,{
+playVisTween(ap(aw.UIElements.Main.Background,0.32,{
 ImageTransparency=targetBgTrans,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 
@@ -16630,7 +16630,7 @@ if i then
 if i:IsA"VideoFrame"then
 i.Visible=true
 elseif typeof(aw.Background)=="string"and aw.Background~=""then
-playVisTween(ap(i,0.18,{
+playVisTween(ap(i,0.32,{
 ImageTransparency=aw.BackgroundImageTransparency,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 end
@@ -16640,12 +16640,12 @@ if aw.OpenButtonMain and aw.IsOpenButtonEnabled then
 aw.OpenButtonMain:Visible(false)
 end
 
-playVisTween(ap(b,0.18,{ImageTransparency=aw.ShadowTransparency},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
-playVisTween(ap(r,0.18,{Size=UDim2.new(0,aw.DragFrameSize,0,4),ImageTransparency=0.8},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(b,0.32,{ImageTransparency=aw.ShadowTransparency},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(r,0.32,{Size=UDim2.new(0,aw.DragFrameSize,0,4),ImageTransparency=0.8},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 z:Set(true)
 
 if aw.Resizable then
-playVisTween(ap(az.ImageLabel,0.18,{ImageTransparency=0.8},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(az.ImageLabel,0.32,{ImageTransparency=0.8},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 aw.CanResize=true
 end
 
@@ -16686,12 +16686,12 @@ aw.CanDropdown=false
 aw.Closed=true
 
 if aw.UIElements.BackgroundGradient then
-playVisTween(ap(aw.UIElements.BackgroundGradient,0.18,{
+playVisTween(ap(aw.UIElements.BackgroundGradient,0.32,{
 ImageTransparency=1,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 end
 
-playVisTween(ap(aw.UIElements.Main.Background,0.18,{
+playVisTween(ap(aw.UIElements.Main.Background,0.32,{
 ImageTransparency=1,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 
@@ -16699,19 +16699,19 @@ if i then
 if i:IsA"VideoFrame"then
 i.Visible=false
 else
-playVisTween(ap(i,0.18,{
+playVisTween(ap(i,0.32,{
 ImageTransparency=1,
 },Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 end
 end
 
-playVisTween(ap(b,0.18,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
-playVisTween(ap(r,0.18,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
-playVisTween(ap(az.ImageLabel,0.18,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(b,0.32,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(r,0.32,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
+playVisTween(ap(az.ImageLabel,0.32,{ImageTransparency=1},Enum.EasingStyle.Quint,Enum.EasingDirection.Out))
 z:Set(false)
 aw.CanResize=false
 
-task.delay(0.19,function()
+task.delay(0.33,function()
 if gen~=_visGen or not aw.Closed then
 return
 end
